@@ -14,7 +14,7 @@ env:
   # renovate: datasource=python-version depName=python
   PYTHON_VERSION: 3.14
   # renovate: datasource=pypi depName=uv
-  UV_VERSION: 0.13.10
+  UV_VERSION: 0.13.15
 
 jobs:
   release:
@@ -31,7 +31,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Install uv ${{ env.UV_VERSION }} & Python ${{ env.PYTHON_VERSION }}
-        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d  # v10.4.0
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
         with:
           # Purposefully disabling cache for release operations
           enable-cache: false
